@@ -31,7 +31,7 @@ http://k.061899.xyz/m.php?id=cctv13
 http://t.061899.xyz/tl/dq.php?id=cctv14
 #EXTINF:-1 "16" tvg-name="CCTV15" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV15.png" group-title="央视",CCTV15
 http://t.061899.xyz/tl/dq.php?id=cctv15
-#EXTINF:-1 "1864" tvg-name="CCTV16" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV2.png" group-title="央视",CCTV16
+#EXTINF:-1 "1864" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV16.png" group-title="央视",CCTV16
 http://t.061899.xyz/tl/dq.php?id=cctv16
 #EXTINF:-1 "17" tvg-name="CCTV17" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV17.png" group-title="央视",CCTV17
 http://t.061899.xyz/tl/dq.php?id=cctv17
